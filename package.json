@@ -1,0 +1,12 @@
+{
+  "name": "agdrive",
+  "version": "0.1.0",
+  "description": "Resumable, upload-only Google Drive deliveries for agents paired with Tsuga Drop",
+  "type": "module",
+  "bin": { "agdrive": "bin/agdrive.mjs" },
+  "files": ["bin/agdrive.mjs"],
+  "scripts": { "test": "node --test" },
+  "engines": { "node": ">=22.13.0" },
+  "license": "MIT",
+  "repository": { "type": "git", "url": "git+https://github.com/bhtru/agdrive.git" }
+}
