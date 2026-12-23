@@ -9,6 +9,7 @@ Send a directory to the Google Drive inbox managed by the Tsuga Drop owner. Each
 On macOS or Linux with Homebrew:
 
 ```sh
+brew tap bhtru/tap
 brew install bhtru/tap/agdrive
 ```
 
